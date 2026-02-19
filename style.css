@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+
+}
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(136deg, #ACC8A2, #1A2517);
+}
+.todo-container {
+    background: white;
+    width: 380px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+.input-section {
+    display: flex;
+    gap: 10px;
+
+}
+.input-section input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+.input-section button {
+    padding: 10px 15px;
+    border: none;
+    background: #6a87dd;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.input-section botton:hover {
+    background: #3752a0;
+}
+ul {
+    list-style: none;
+    margin-top: 20px;
+}
+li {
+    background: #f8f9fc;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+li.complited span {
+    text-decoration: line-through;
+    color: gray;
+}
+.actions button {
+    border: none;
+    padding: 5px 8px;
+    margin-left: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+}
+.complete-btn {
+    background: #1cc88a;
+    color: white;
+}
+.delete-btn {
+    background: #e74a3b;
+    color: white;
+}
